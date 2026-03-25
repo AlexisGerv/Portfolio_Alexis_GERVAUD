@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alexis Gervaud — Développeur Web</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="#" class="nav-logo">A.Gervaud</a>
+  <button class="hamburger" id="menuToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-liens" id="navLiens">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="accueil">
+  <div class="accueil-fond">
+    <div class="ciel-degrade"></div>
+    <svg class="montagne-svg" viewBox="0 0 1440 500" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="position:absolute;bottom:0;left:0;right:0;width:100%;height:55vh;z-index:3">
+      <path d="M-50 500 L150 220 L250 280 L400 180 L500 250 L650 150 L780 230 L900 170 L1000 240 L1100 160 L1250 230 L1350 190 L1490 300 L1490 500Z" fill="#3a3d45" opacity=".5"/>
+      <path d="M-50 500 L100 300 L200 340 L350 240 L480 310 L580 220 L700 280 L800 200 L920 260 L1050 190 L1150 270 L1300 230 L1400 290 L1490 250 L1490 500Z" fill="#2a2c33"/>
+      <path d="M350 240 L370 250 L355 248 L340 255 L350 240Z" fill="rgba(245,242,237,.25)"/>
+      <path d="M580 220 L600 232 L590 228 L575 235 L565 232 L580 220Z" fill="rgba(245,242,237,.3)"/>
+      <path d="M800 200 L820 214 L810 210 L795 216 L785 212 L800 200Z" fill="rgba(245,242,237,.35)"/>
+      <path d="M1050 190 L1075 205 L1060 200 L1045 207 L1035 203 L1050 190Z" fill="rgba(245,242,237,.3)"/>
+      <path d="M-50 500 L50 370 L150 400 L280 330 L380 380 L500 300 L620 360 L720 310 L850 350 L950 290 L1080 340 L1200 310 L1300 360 L1400 330 L1490 380 L1490 500Z" fill="#1e1f24"/>
+      <path d="M-50 500 L50 420 L100 430 L180 410 L250 425 L340 395 L420 415 L500 390 L580 410 L660 395 L740 408 L830 392 L920 405 L1000 388 L1080 402 L1160 393 L1250 408 L1340 395 L1420 410 L1490 400 L1490 500Z" fill="#1a1a1f"/>
+    </svg>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:15vh;background:linear-gradient(0deg,var(--stone) 0%,transparent 100%);z-index:5;pointer-events:none"></div>
+  </div>
+  <div class="accueil-contenu">
+    <p class="accueil-salutation">Bienvenue au sommet</p>
+    <h1 class="accueil-nom">Alexis Gervaud</h1>
+    <p class="accueil-titre">Développeur Web</p>
+    <p class="accueil-sous-titre">Alternance — Web · Serveurs · Cybersécurité</p>
+    <div class="accueil-localisation">
+      <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Dijon, France
+    </div>
+    <div class="accueil-ligne"></div>
+    <div class="accueil-defilement">
+      <a href="#about">
+        <div class="indicateur-defilement"></div>
+        <span>Explorer</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-conteneur">
+    <div class="apropos-grille revelation">
+      <div class="apropos-gauche">
+        <div class="apropos-portrait">
+          <a href="projet/Alexis_Gervaud_CV.pdf" download class="apropos-portrait-interieur" title="Télécharger mon CV">
+            <embed src="projet/Alexis_Gervaud_CV.pdf" type="application/pdf">
+            <div class="apropos-cv-overlay">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Télécharger CV</span>
+            </div>
+          </a>
+        </div>
+        <div class="apropos-carte-infos">
+          <div class="apropos-element-info">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>06 64 33 04 57</span>
+          </div>
+          <div class="apropos-element-info">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:alexisgerv@gmail.com">alexisgerv@gmail.com</a>
+          </div>
+          <div class="apropos-element-info">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Dijon, 21000</span>
+          </div>
+          <div class="apropos-element-info">
+            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <a href="https://www.linkedin.com/in/alexis-gervaud/" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="section-etiquette">À propos</div>
+        <h2 class="section-titre">Construire du code<br>à la hauteur du sommet</h2>
+        <div class="apropos-texte">
+          <p>Étudiant en <strong>BUT MMI parcours DWDI</strong> à l'IUT de Dijon, je suis à la recherche d'une <strong>alternance en développement web</strong>, installation de serveurs web ou cybersécurité.</p>
+          <p>Passionné par le <strong>développement web</strong> et les <strong>infrastructures serveur</strong>, j'aime autant coder un site web que configurer un serveur sous Linux. Comme en montagne, je crois que chaque projet réussi repose sur une <strong>préparation rigoureuse</strong> et une exécution précise.</p>
+        </div>
+        <div class="chronologie-grille">
+          <div>
+            <div class="chronologie-col-titre">
+              <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Formation
+            </div>
+            <div class="chronologie-element">
+              <div class="chronologie-date">2024 — Présent</div>
+              <div class="chronologie-titre">BUT MMI — Parcours DWDI</div>
+              <div class="chronologie-lieu">IUT Dijon · 2ᵉ année</div>
+            </div>
+            <div class="chronologie-element">
+              <div class="chronologie-date">2023 — 2024</div>
+              <div class="chronologie-titre">BUT Informatique</div>
+              <div class="chronologie-lieu">IUT Dijon · 1ʳᵉ année</div>
+            </div>
+          </div>
+          <div>
+            <div class="chronologie-col-titre">
+              <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Expérience
+            </div>
+            <div class="chronologie-element">
+              <div class="chronologie-date">Jan. — Avr. 2026</div>
+              <div class="chronologie-titre">Stage Développeur Web</div>
+              <div class="chronologie-lieu">CT Concept · 10 semaines</div>
+              <div class="chronologie-description">Développement d'application web Blazor Server</div>
+            </div>
+            <div class="chronologie-element">
+              <div class="chronologie-date">Juin — Août 2025</div>
+              <div class="chronologie-titre">Manutentionnaire</div>
+              <div class="chronologie-lieu">Dijon Céréale · Job d'été</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-conteneur">
+    <div class="section-etiquette revelation">Compétences</div>
+    <h2 class="section-titre revelation">L'équipement technique</h2>
+    <div class="competences-categories">
+      <div class="competence-categorie revelation">
+        <div class="competence-cat-entete">
+          <span class="competence-cat-icone">⚡</span>
+          <h3 class="competence-cat-nom">Langages</h3>
+        </div>
+        <div class="competences-elements">
+          <span class="competence-pastille langage">HTML</span>
+          <span class="competence-pastille langage">CSS</span>
+          <span class="competence-pastille langage">JavaScript</span>
+          <span class="competence-pastille langage">PHP</span>
+          <span class="competence-pastille langage">C#</span>
+          <span class="competence-pastille langage">SQL</span>
+          <span class="competence-pastille langage">SQL Server</span>
+        </div>
+      </div>
+      <div class="competence-categorie revelation">
+        <div class="competence-cat-entete">
+          <span class="competence-cat-icone">🛠</span>
+          <h3 class="competence-cat-nom">Logiciels & Outils</h3>
+        </div>
+        <div class="competences-elements">
+          <span class="competence-pastille outil">Docker</span>
+          <span class="competence-pastille outil">GitHub</span>
+          <span class="competence-pastille outil">Visual Studio</span>
+          <span class="competence-pastille outil">VS Code</span>
+          <span class="competence-pastille outil">HeidiSQL</span>
+          <span class="competence-pastille outil">SSMS</span>
+          <span class="competence-pastille outil">MariaDB</span>
+          <span class="competence-pastille outil">VirtualBox</span>
+        </div>
+      </div>
+      <div class="competence-categorie revelation">
+        <div class="competence-cat-entete">
+          <span class="competence-cat-icone">🏔</span>
+          <h3 class="competence-cat-nom">Systèmes & Divers</h3>
+        </div>
+        <div class="competences-elements">
+          <span class="competence-pastille autre">Linux (Debian/Ubuntu)</span>
+          <span class="competence-pastille autre">Nginx</span>
+          <span class="competence-pastille autre">Apache</span>
+          <span class="competence-pastille autre">Claude Code</span>
+          <span class="competence-pastille autre">Codex</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-conteneur">
+    <div class="section-etiquette revelation">Réalisations</div>
+    <h2 class="section-titre revelation">Sommets atteints</h2>
+
+    <div class="projet-carte revelation">
+      <div class="projet-apercu">
+        <div class="projet-apercu-texte">@page "/dashboard"
+@inject IDbContext Db
+
+&lt;PageTitle&gt;Optimisation&lt;/PageTitle&gt;
+
+@code {
+  protected override async Task
+    OnInitializedAsync() {
+    data = await Db.GetAsync();
+  }
+}</div>
+      </div>
+      <div class="projet-infos">
+        <div class="projet-numero">01</div>
+        <h3>Application Blazor Server</h3>
+        <p>Développement d'une application web complète en Blazor Server lors de mon stage chez CT Concept. Interface moderne, architecture robuste et connexion base de données.</p>
+        <div class="projet-technologies">
+          <span>C#</span><span>Blazor</span><span>.NET</span><span>SQL Server</span>
+        </div>
+        <a href="#" class="projet-lien">En savoir plus</a>
+      </div>
+    </div>
+
+    <div class="projet-carte revelation">
+      <div class="projet-apercu">
+        <div class="projet-apercu-texte">     
+
+server {
+  listen 443 ssl http2;
+  server_name monsite.duckdns.org;
+
+  ssl_certificate /etc/letsencrypt/live/monsite/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/monsite/privkey.pem;
+
+  root /var/www/html;
+  index index.html;
+
+}</div>
+      </div>
+      <div class="projet-infos">
+        <div class="projet-numero">02</div>
+        <h3>Portfolio auto-hébergé</h3>
+        <p>Ce portfolio est hébergé sur un Raspberry Pi chez moi, avec Nginx comme serveur web, un certificat SSL Let's Encrypt et un DNS dynamique. Un vrai petit serveur maison.</p>
+        <div class="projet-technologies">
+          <span>Raspberry Pi</span><span>Nginx</span><span>Let's Encrypt</span><span>Linux</span><span>DuckDNS</span>
+        </div>
+        <button class="projet-bouton-detail" onclick="basculerTutoriel(this)"><span class="fleche">→</span> Comment ça marche</button>
+      </div>
+      <div class="projet-detail" id="detailTutoriel">
+        <div class="projet-detail-interieur">
+          <div class="etapes-tutoriel">
+            <div class="etape-tutoriel">
+              <h4>Préparer le Raspberry Pi</h4>
+              <p>Installer Raspberry Pi OS (Debian), le connecter au réseau et lui attribuer une <strong>IP locale fixe</strong> depuis l'interface de la box (bail DHCP statique).</p>
+              <div class="note-tutoriel">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <span>Par exemple 192.168.1.50 — cette IP ne changera plus à chaque redémarrage.</span>
+              </div>
+            </div>
+            <div class="etape-tutoriel">
+              <h4>Installer Nginx</h4>
+              <p>Se connecter en SSH au Pi puis installer le serveur web :</p>
+              <div class="bloc-code-tutoriel">sudo apt update && sudo apt upgrade -y
+sudo apt install nginx -y
+sudo systemctl enable nginx</div>
+              <p>Nginx démarre automatiquement et écoute sur le port 80. On peut vérifier en tapant l'IP du Pi dans un navigateur sur le réseau local.</p>
+            </div>
+            <div class="etape-tutoriel">
+              <h4>Déposer le site</h4>
+              <p>Copier le fichier <code>index.html</code> dans le dossier web par défaut de Nginx :</p>
+              <div class="bloc-code-tutoriel">sudo cp index.html /var/www/html/index.html
+sudo chown www-data:www-data /var/www/html/index.html</div>
+              <p>Le site est maintenant accessible en local à l'adresse <code>http://192.168.1.50</code>.</p>
+            </div>
+            <div class="etape-tutoriel">
+              <h4>Ouvrir l'accès depuis Internet</h4>
+              <p>Dans l'interface de la box (souvent <code>192.168.1.1</code>), créer une <strong>redirection de port</strong> (NAT) :</p>
+              <div class="bloc-code-tutoriel">Port 80  (HTTP)  → 192.168.1.50:80
+Port 443 (HTTPS) → 192.168.1.50:443</div>
+              <p>Ensuite, configurer un <strong>DNS dynamique</strong> gratuit (DuckDNS, No-IP…) pour obtenir un nom de domaine qui pointe toujours vers votre box, même si votre IP publique change.</p>
+              <div class="bloc-code-tutoriel"># Exemple avec DuckDNS (cron toutes les 5 min)
+*/5 * * * * curl -s "https://www.duckdns.org/update?domains=monsite&token=MON_TOKEN"</div>
+            </div>
+            <div class="etape-tutoriel">
+              <h4>Sécuriser avec HTTPS</h4>
+              <p>Installer <strong>Certbot</strong> pour obtenir un certificat SSL gratuit Let's Encrypt :</p>
+              <div class="bloc-code-tutoriel">sudo apt install certbot python3-certbot-nginx -y
+sudo certbot --nginx -d monsite.duckdns.org</div>
+              <p>Certbot configure automatiquement Nginx pour servir le site en HTTPS avec le certificat. Le renouvellement est automatique.</p>
+              <div class="note-tutoriel">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <span>Le cadenas vert apparaît dans le navigateur — le site est sécurisé et accessible au monde entier depuis un Raspberry Pi à la maison.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="projet-carte revelation">
+      <div class="projet-apercu">
+        <div class="projet-apercu-texte">
+          
+// Impact de l'IA
+// SAE303 — Dataviz
+
+const trace = {
+  type: 'heatmap',
+  z: data.values,
+  x: sectors,
+  y: years,
+  colorscale: 'Viridis'
+};
+
+</div>
+      </div>
+      <div class="projet-infos">
+        <div class="projet-numero">03</div>
+        <h3>Dataviz — Impact de l'IA</h3>
+        <p>Visualisation de données sur l'impact de l'IA sur les emplois et les entreprises. Réalisé dans le cadre de la SAE303 du BUT MMI, avec heatmaps, box plots et graphiques interactifs.</p>
+        <div class="projet-technologies">
+          <span>JavaScript</span><span>D3.js</span><span>Plotly.js</span><span>CSV</span>
+        </div>
+        <a href="#" class="projet-lien" data-url="projet/Dataviz/index.html" data-titre="Dataviz — Impact de l'IA">Voir le projet</a>
+      </div>
+    </div>
+
+    <div class="interets-section revelation">
+      <div class="section-etiquette">Centres d'intérêt</div>
+      <h2 class="section-titre" style="margin-bottom:2rem">Hors des sentiers battus</h2>
+      <div class="interets-grille">
+        <div class="interet-carte">
+          <span class="interet-icone">🏔</span>
+          <h3 class="interet-nom">Sport & Outdoor</h3>
+          <p class="interet-details">Randonnée · Ski · Musculation</p>
+        </div>
+        <div class="interet-carte">
+          <span class="interet-icone">🎮</span>
+          <h3 class="interet-nom">Jeux Vidéo</h3>
+          <p class="interet-details">League of Legends · Elden Ring · Marathon<br>Stratégie · RPG · FPS</p>
+        </div>
+        <div class="interet-carte">
+          <span class="interet-icone">🎬</span>
+          <h3 class="interet-nom">Cinéma</h3>
+          <p class="interet-details">Policier · Thriller<br>Science-Fiction · Fantasy</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-conteneur">
+    <div class="contact-interieur revelation">
+      <div class="section-etiquette">Contact</div>
+      <h2 class="section-titre">Prêt pour l'ascension ?</h2>
+      <p class="contact-accroche">À la recherche d'une alternance en développement web, serveurs ou cybersécurité. Partant pour de nouvelles aventures.</p>
+      <div class="contact-details">
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:alexisgerv@gmail.com">alexisgerv@gmail.com</a>
+        </div>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>06 64 33 04 57</span>
+        </div>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Dijon, 21000</span>
+        </div>
+      </div>
+      <div class="contact-liens">
+        <a href="mailto:alexisgerv@gmail.com" class="contact-bouton principal">Envoyer un mail</a>
+        <a href="https://www.linkedin.com/in/alexis-gervaud/" target="_blank" class="contact-bouton">LinkedIn</a>
+      </div>
+      <div class="langue-rangee">
+        <div class="langue-badge"><strong>Français</strong> — Natif</div>
+        <div class="langue-badge"><strong>Anglais</strong> — Lu, parlé et écrit</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Alexis Gervaud — Conçu avec passion, quelque part en altitude.</p>
+</footer>
+
+<div class="modale" id="modale" role="dialog" aria-modal="true">
+  <div class="modale-entete">
+    <span class="modale-titre" id="modaleTitre"></span>
+    <div class="modale-actions">
+      <a class="modale-onglet" id="modaleOnglet" href="#" target="_blank" rel="noopener">↗ Ouvrir dans un onglet</a>
+      <button class="modale-fermer" id="modaleFermer" aria-label="Fermer">✕</button>
+    </div>
+  </div>
+  <iframe class="modale-cadre" id="modaleCadre" src="" title="Aperçu du projet"></iframe>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
